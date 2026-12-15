@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[10,)"
+issueTrackerURL = "https://github.com/sillyangel/more-spear-enchants/issues"
+updateJSONURL= "https://api.modrinth.com/updates/more-spear-enchantments/forge_updates.json"
+license = "MIT"
+
+
+[[mods]]
+modId = "more_spear_enchantments"
+version = "${version}"
+displayName = "More Spear Enchantments"
+authors = "sillyangel"
+description = '''
+more enchantments for the newly added spear from the Mounts of Mayhem update.
+'''
+iconFile = "icon.png"
+
+[[dependencies.more_spear_enchantments]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.25-beta,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.more_spear_enchantments]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.more_spear_enchantments]]
+modId = "architectury"
+type = "required"
+versionRange = "[22.0.3,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "more_spear_enchantments.mixins.json"

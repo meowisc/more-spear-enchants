@@ -41,14 +41,9 @@ public record OverrunEnchantmentEffect(LevelBasedValue duration) implements Ench
             return;
         }
 
-        // Only activate when the enemy dies
-        if (victim.isAlive()) {
-            return;
-        }
-
+        // Speed is unconditional: every hit refreshes it, no kill required.
         int time = (int) duration.calculate(level);
 
-        // Give speed after killing
         player.addEffect(
                 new MobEffectInstance(
                         MobEffects.SPEED,
@@ -57,18 +52,19 @@ public record OverrunEnchantmentEffect(LevelBasedValue duration) implements Ench
                 )
         );
 
+        // The forward shove stays tied to killing the target.
+        if (victim.isAlive()) {
+            return;
+        }
 
         // Push player forward
+        double force = 0.8 + (level * 0.25);
         Vec3 movement = player.getLookAngle()
-                .multiply(
-                        0.6 + (level * 0.2),
-                        0,
-                        0.6 + (level * 0.2)
-                );
+                .multiply(force, 0, force);
 
         player.push(
                 movement.x,
-                0.25,
+                0.35,
                 movement.z
         );
 

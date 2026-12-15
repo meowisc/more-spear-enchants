@@ -13,7 +13,7 @@ authors = "sillyangel"
 description = '''
 more enchantments for the newly added spear from the Mounts of Mayhem update.
 '''
-logoFile = "icon.png"
+iconFile = "icon.png"
 
 [[dependencies.more_spear_enchantments]]
 modId = "neoforge"
