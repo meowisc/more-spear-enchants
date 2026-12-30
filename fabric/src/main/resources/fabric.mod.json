@@ -5,11 +5,11 @@
   "name": "More Spear Enchantments",
   "description": "more enchantments for the newly added spear from the Mounts of Mayhem update.",
   "authors": [
-    "sillyangel"
+    "meowisc"
   ],
   "contact": {
     "homepage": "https://sillyangel.dev/",
-    "sources": "https://github.com/sillyangel/more-spear-enchants"
+    "sources": "https://github.com/meowisc/more-spear-enchants"
   },
   "license": "MIT",
   "icon": "assets/more_spear_enchantments/icon.png",
